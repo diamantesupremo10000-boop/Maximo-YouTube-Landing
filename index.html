@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <!-- SEO básico -->
+  <title>Landing para PYMEs — Crece con presencia digital</title>
+  <meta name="description" content="Landing page optimizada para PYMEs: diseño móvil-first, carga rápida, llamadas a la acción y contacto directo por WhatsApp para convertir clientes." />
+  <meta name="keywords" content="landing page, PYMEs, diseño móvil, marketing digital, WhatsApp" />
+  <link rel="canonical" href="https://tusitio.example/landing" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Landing para PYMEs — Crece con presencia digital" />
+  <meta property="og:description" content="Landing page optimizada para PYMEs: diseño móvil-first, carga rápida y contacto por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tusitio.example/landing" />
+  <meta property="og:image" content="https://tusitio.example/og-image.jpg" />
+
+  <!-- Preconnect / fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Tipografía optimizada -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon simple (SVG inline fallback) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%230affc6%22 rx=20/></svg>">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD (estructura básica para SEO local/empresa) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Landing para PYMEs",
+    "description": "Soluciones rápidas y efectivas para mejorar la presencia digital de tu negocio.",
+    "url": "https://tusitio.example/landing",
+    "telephone": "+5219131096378",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "MX"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <!-- Logo (SVG minimal inline para rendimiento) -->
+      <a href="#" class="logo" aria-label="Inicio - Landing para PYMEs">
+        <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#0affc6"/>
+          <path d="M6 17V7l8 5-8 5z" fill="#07101a"/>
+        </svg>
+        <span class="brand">PYME Boost</span>
+      </a>
+
+      <!-- Hamburger -->
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav">
+        <span class="sr-only">Abrir menú</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav" class="nav" role="navigation" aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a href="#main" class="nav-link">Inicio</a></li>
+          <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+          <li><a href="#caracteristicas" class="nav-link">Características</a></li>
+          <li><a href="#contacto" class="nav-link cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="main" role="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <h1 id="hero-title" class="hero-title">Convierte visitantes en clientes</h1>
+          <p class="hero-sub">Landing optimizada para PYMEs — rápida, clara y orientada a resultados. Más visibilidad. Más leads. Más ventas.</p>
+          <div class="hero-ctas">
+            <a class="btn primary neon" href="#contacto">Contactar ahora</a>
+            <a class="btn ghost" href="#beneficios">Ver beneficios</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal" aria-hidden="true">
+          <!-- Ejemplo de imagen optimizada con srcset + lazy loading -->
+          <picture>
+            <source srcset="images/hero-400.webp 400w, images/hero-800.webp 800w" type="image/webp">
+            <img
+              src="images/hero-400.jpg"
+              srcset="images/hero-400.jpg 400w, images/hero-800.jpg 800w"
+              sizes="(max-width:600px) 80vw, (max-width:900px) 40vw, 480px"
+              alt="Representación gráfica de crecimiento de negocio"
+              loading="lazy"
+              class="mockup"
+            />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="section benefits container">
+      <h2 class="section-title reveal">Cómo ayuda esta landing a crecer tu negocio</h2>
+      <p class="lead reveal">Diseñada para convertir: mensajes claros, procesos simples y acciones directas (WhatsApp y llamadas a la acción).</p>
+
+      <div class="grid benefits-grid">
+        <article class="card reveal">
+          <h3>Captación inmediata</h3>
+          <p>Formularios y botón de WhatsApp visibles desde el primer scroll para reducir la fricción.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Carga rápida</h3>
+          <p>Optimización de assets, lazy loading y código limpio para mejorar Core Web Vitals.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Diseño móvil-first</h3>
+          <p>Interfaz priorizada para móviles: botones grandes, texto legible y navegación simple.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>SEO & confianza</h3>
+          <p>Meta etiquetas, esquema JSON-LD y contenido jerárquico para mejor indexación y confianza del usuario.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Características -->
+    <section id="caracteristicas" class="section container">
+      <h2 class="section-title reveal">Características técnicas y experiencia</h2>
+
+      <ul class="features-list">
+        <li class="feature reveal"><strong>Animaciones suaves</strong> — fade, slide y micro-bounce al cargar elementos.</li>
+        <li class="feature reveal"><strong>Scroll reveal escalonado</strong> — aparece el contenido conforme bajas.</li>
+        <li class="feature reveal"><strong>Botones con glow neon</strong> — efecto destacado en hover para CTR más alto.</li>
+        <li class="feature reveal"><strong>Accesibilidad</strong> — navegación por teclado y contrastes adecuados.</li>
+      </ul>
+    </section>
+
+    <!-- CTA simple con contacto WhatsApp -->
+    <section id="contacto" class="section cta-section container">
+      <div class="cta-card reveal">
+        <h2>Listo para crecer hoy</h2>
+        <p class="muted">Habla directo por WhatsApp y recibe una propuesta personalizada en minutos.</p>
+
+        <!-- WhatsApp link: se ofrece wa.me con prefijo internacional. -->
+        <div class="cta-actions">
+          <a class="btn primary neon" href="https://wa.me/5219131096378" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="#07101a" d="M..."/></svg>
+            Enviar WhatsApp
+          </a>
+          <a class="btn outline" href="mailto:contacto@tusitio.example">Enviar correo</a>
+        </div>
+
+        <p class="small muted">Número: <a href="tel:+5219131096378">+52 913 109 6378</a></p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="small muted">© <span id="year"></span> PYME Boost — Diseñado para resultados. <span class="sep">·</span> <a href="#privacidad">Política de privacidad</a></p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Scripts -->
+  <script defer src="main.js"></script>
+</body>
+</html>
